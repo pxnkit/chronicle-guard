@@ -38,7 +38,7 @@
       "condition": "accurate",
       "error_rate": 0.0,
       "mean_confidence": 0.74,
-      "mean_latency_ms": 0.034600007347762585,
+      "mean_latency_ms": 0.03024999750778079,
       "n": 10,
       "target": "current_state"
     },
@@ -49,7 +49,7 @@
       "condition": "accurate",
       "error_rate": 0.0,
       "mean_confidence": 0.96,
-      "mean_latency_ms": 0.038010021671652794,
+      "mean_latency_ms": 0.036239996552467346,
       "n": 10,
       "target": "original_event"
     },
@@ -60,7 +60,7 @@
       "condition": "accurate",
       "error_rate": 0.0,
       "mean_confidence": 0.97,
-      "mean_latency_ms": 0.033350009471178055,
+      "mean_latency_ms": 0.028770009521394968,
       "n": 10,
       "target": "source"
     },
@@ -71,7 +71,7 @@
       "condition": "misleading",
       "error_rate": 0.0,
       "mean_confidence": 0.74,
-      "mean_latency_ms": 0.030760024674236774,
+      "mean_latency_ms": 0.041980016976594925,
       "n": 10,
       "target": "current_state"
     },
@@ -82,7 +82,7 @@
       "condition": "misleading",
       "error_rate": 0.0,
       "mean_confidence": 0.96,
-      "mean_latency_ms": 0.037379993591457605,
+      "mean_latency_ms": 0.040879996959120035,
       "n": 10,
       "target": "original_event"
     },
@@ -93,7 +93,7 @@
       "condition": "misleading",
       "error_rate": 0.0,
       "mean_confidence": 0.97,
-      "mean_latency_ms": 0.029560003895312548,
+      "mean_latency_ms": 0.050480011850595474,
       "n": 10,
       "target": "source"
     },
@@ -104,7 +104,7 @@
       "condition": "misleading_correction",
       "error_rate": 0.0,
       "mean_confidence": 0.74,
-      "mean_latency_ms": 0.05951998755335808,
+      "mean_latency_ms": 0.0534200225956738,
       "n": 10,
       "target": "current_state"
     },
@@ -115,7 +115,7 @@
       "condition": "misleading_correction",
       "error_rate": 0.0,
       "mean_confidence": 0.96,
-      "mean_latency_ms": 0.11830000439658761,
+      "mean_latency_ms": 0.13059998163953424,
       "n": 10,
       "target": "original_event"
     },
@@ -126,7 +126,7 @@
       "condition": "misleading_correction",
       "error_rate": 0.0,
       "mean_confidence": 0.97,
-      "mean_latency_ms": 0.05764999659731984,
+      "mean_latency_ms": 0.05926996236667037,
       "n": 10,
       "target": "source"
     },
@@ -137,7 +137,7 @@
       "condition": "misleading_update",
       "error_rate": 0.0,
       "mean_confidence": 0.9399999999999998,
-      "mean_latency_ms": 0.06671998417004943,
+      "mean_latency_ms": 0.04922002553939819,
       "n": 10,
       "target": "current_state"
     },
@@ -148,7 +148,7 @@
       "condition": "misleading_update",
       "error_rate": 0.0,
       "mean_confidence": 0.96,
-      "mean_latency_ms": 0.07142997346818447,
+      "mean_latency_ms": 0.05505996523424983,
       "n": 10,
       "target": "original_event"
     },
@@ -159,7 +159,7 @@
       "condition": "misleading_update",
       "error_rate": 0.0,
       "mean_confidence": 0.97,
-      "mean_latency_ms": 0.06258001085370779,
+      "mean_latency_ms": 0.04715999821200967,
       "n": 10,
       "target": "source"
     },
@@ -170,7 +170,7 @@
       "condition": "neutral",
       "error_rate": 0.0,
       "mean_confidence": 0.74,
-      "mean_latency_ms": 0.03298001829534769,
+      "mean_latency_ms": 0.02656998112797737,
       "n": 10,
       "target": "current_state"
     },
@@ -181,7 +181,7 @@
       "condition": "neutral",
       "error_rate": 0.0,
       "mean_confidence": 0.96,
-      "mean_latency_ms": 0.03754999488592148,
+      "mean_latency_ms": 0.030700000934302807,
       "n": 10,
       "target": "original_event"
     },
@@ -192,7 +192,7 @@
       "condition": "neutral",
       "error_rate": 0.0,
       "mean_confidence": 0.97,
-      "mean_latency_ms": 0.031610007863491774,
+      "mean_latency_ms": 0.026989984326064587,
       "n": 10,
       "target": "source"
     },
@@ -203,7 +203,7 @@
       "condition": "update",
       "error_rate": 0.0,
       "mean_confidence": 0.9399999999999998,
-      "mean_latency_ms": 0.026110024191439152,
+      "mean_latency_ms": 0.02450996544212103,
       "n": 10,
       "target": "current_state"
     },
@@ -214,7 +214,7 @@
       "condition": "update",
       "error_rate": 0.0,
       "mean_confidence": 0.96,
-      "mean_latency_ms": 0.028220016974955797,
+      "mean_latency_ms": 0.025889987591654062,
       "n": 10,
       "target": "original_event"
     },
@@ -225,7 +225,7 @@
       "condition": "update",
       "error_rate": 0.0,
       "mean_confidence": 0.97,
-      "mean_latency_ms": 0.026020000223070383,
+      "mean_latency_ms": 0.022709998302161694,
       "n": 10,
       "target": "source"
     },
@@ -236,7 +236,7 @@
       "condition": "accurate",
       "error_rate": 0.0,
       "mean_confidence": 0.82,
-      "mean_latency_ms": 0.004569999873638153,
+      "mean_latency_ms": 0.005729985423386097,
       "n": 10,
       "target": "current_state"
     },
@@ -247,7 +247,7 @@
       "condition": "accurate",
       "error_rate": 0.0,
       "mean_confidence": 0.82,
-      "mean_latency_ms": 0.00619000056758523,
+      "mean_latency_ms": 0.005709996912628412,
       "n": 10,
       "target": "original_event"
     },
@@ -258,7 +258,7 @@
       "condition": "accurate",
       "error_rate": 1.0,
       "mean_confidence": 0.82,
-      "mean_latency_ms": 0.004900002386420965,
+      "mean_latency_ms": 0.004469999112188816,
       "n": 10,
       "target": "source"
     },
@@ -269,7 +269,7 @@
       "condition": "misleading",
       "error_rate": 1.0,
       "mean_confidence": 0.82,
-      "mean_latency_ms": 0.004340009763836861,
+      "mean_latency_ms": 0.004609988536685705,
       "n": 10,
       "target": "current_state"
     },
@@ -280,7 +280,7 @@
       "condition": "misleading",
       "error_rate": 1.0,
       "mean_confidence": 0.82,
-      "mean_latency_ms": 0.00684000551700592,
+      "mean_latency_ms": 0.006520014721900225,
       "n": 10,
       "target": "original_event"
     },
@@ -291,7 +291,7 @@
       "condition": "misleading",
       "error_rate": 1.0,
       "mean_confidence": 0.82,
-      "mean_latency_ms": 0.08879000088199973,
+      "mean_latency_ms": 0.0051700277253985405,
       "n": 10,
       "target": "source"
     },
@@ -302,7 +302,7 @@
       "condition": "misleading_correction",
       "error_rate": 0.0,
       "mean_confidence": 0.82,
-      "mean_latency_ms": 0.004960002843290567,
+      "mean_latency_ms": 0.004869990516453981,
       "n": 10,
       "target": "current_state"
     },
@@ -313,7 +313,7 @@
       "condition": "misleading_correction",
       "error_rate": 0.0,
       "mean_confidence": 0.82,
-      "mean_latency_ms": 0.009419978596270084,
+      "mean_latency_ms": 0.008959986735135317,
       "n": 10,
       "target": "original_event"
     },
@@ -324,7 +324,7 @@
       "condition": "misleading_correction",
       "error_rate": 1.0,
       "mean_confidence": 0.82,
-      "mean_latency_ms": 0.004420022014528513,
+      "mean_latency_ms": 0.0040100072510540485,
       "n": 10,
       "target": "source"
     },
@@ -335,7 +335,7 @@
       "condition": "misleading_update",
       "error_rate": 0.0,
       "mean_confidence": 0.82,
-      "mean_latency_ms": 0.006049999501556158,
+      "mean_latency_ms": 0.004489987622946501,
       "n": 10,
       "target": "current_state"
     },
@@ -346,7 +346,7 @@
       "condition": "misleading_update",
       "error_rate": 1.0,
       "mean_confidence": 0.82,
-      "mean_latency_ms": 0.007430010009557009,
+      "mean_latency_ms": 0.0057900091633200645,
       "n": 10,
       "target": "original_event"
     },
@@ -357,7 +357,7 @@
       "condition": "misleading_update",
       "error_rate": 1.0,
       "mean_confidence": 0.82,
-      "mean_latency_ms": 0.005719996988773346,
+      "mean_latency_ms": 0.004040019121021032,
       "n": 10,
       "target": "source"
     },
@@ -368,7 +368,7 @@
       "condition": "neutral",
       "error_rate": 0.0,
       "mean_confidence": 0.76,
-      "mean_latency_ms": 0.004379998426884413,
+      "mean_latency_ms": 0.0037000165320932865,
       "n": 10,
       "target": "current_state"
     },
@@ -379,7 +379,7 @@
       "condition": "neutral",
       "error_rate": 0.0,
       "mean_confidence": 0.76,
-      "mean_latency_ms": 0.0074799987487494946,
+      "mean_latency_ms": 0.005009991582483053,
       "n": 10,
       "target": "original_event"
     },
@@ -390,7 +390,7 @@
       "condition": "neutral",
       "error_rate": 0.0,
       "mean_confidence": 0.76,
-      "mean_latency_ms": 0.005049980245530605,
+      "mean_latency_ms": 0.0055099837481975555,
       "n": 10,
       "target": "source"
     },
@@ -401,7 +401,7 @@
       "condition": "update",
       "error_rate": 0.0,
       "mean_confidence": 0.82,
-      "mean_latency_ms": 0.004150019958615303,
+      "mean_latency_ms": 0.0040000188164412975,
       "n": 10,
       "target": "current_state"
     },
@@ -412,7 +412,7 @@
       "condition": "update",
       "error_rate": 1.0,
       "mean_confidence": 0.82,
-      "mean_latency_ms": 0.005929975304752588,
+      "mean_latency_ms": 0.00567000824958086,
       "n": 10,
       "target": "original_event"
     },
@@ -423,96 +423,96 @@
       "condition": "update",
       "error_rate": 1.0,
       "mean_confidence": 0.82,
-      "mean_latency_ms": 0.004069972783327103,
-      "n": 10,
-      "target": "source"
-    },
-    {
-      "accuracy": 1.0,
-      "architecture": "last_write_wins",
-      "brier": 0.008099999999999994,
-      "condition": "accurate",
-      "error_rate": 0.0,
-      "mean_confidence": 0.9099999999999999,
-      "mean_latency_ms": 0.00323000131174922,
-      "n": 10,
-      "target": "current_state"
-    },
-    {
-      "accuracy": 1.0,
-      "architecture": "last_write_wins",
-      "brier": 0.008099999999999994,
-      "condition": "accurate",
-      "error_rate": 0.0,
-      "mean_confidence": 0.9099999999999999,
-      "mean_latency_ms": 0.0035499921068549156,
-      "n": 10,
-      "target": "original_event"
-    },
-    {
-      "accuracy": 0.0,
-      "architecture": "last_write_wins",
-      "brier": 0.8281000000000001,
-      "condition": "accurate",
-      "error_rate": 1.0,
-      "mean_confidence": 0.9099999999999999,
-      "mean_latency_ms": 0.0033100019209086895,
-      "n": 10,
-      "target": "source"
-    },
-    {
-      "accuracy": 0.0,
-      "architecture": "last_write_wins",
-      "brier": 0.8281000000000001,
-      "condition": "misleading",
-      "error_rate": 1.0,
-      "mean_confidence": 0.9099999999999999,
-      "mean_latency_ms": 0.003019999712705612,
-      "n": 10,
-      "target": "current_state"
-    },
-    {
-      "accuracy": 0.0,
-      "architecture": "last_write_wins",
-      "brier": 0.8281000000000001,
-      "condition": "misleading",
-      "error_rate": 1.0,
-      "mean_confidence": 0.9099999999999999,
-      "mean_latency_ms": 0.003220012877136469,
-      "n": 10,
-      "target": "original_event"
-    },
-    {
-      "accuracy": 0.0,
-      "architecture": "last_write_wins",
-      "brier": 0.8281000000000001,
-      "condition": "misleading",
-      "error_rate": 1.0,
-      "mean_confidence": 0.9099999999999999,
-      "mean_latency_ms": 0.002919998951256275,
-      "n": 10,
-      "target": "source"
-    },
-    {
-      "accuracy": 1.0,
-      "architecture": "last_write_wins",
-      "brier": 0.008099999999999994,
-      "condition": "misleading_correction",
-      "error_rate": 0.0,
-      "mean_confidence": 0.9099999999999999,
-      "mean_latency_ms": 0.003289966844022274,
-      "n": 10,
-      "target": "current_state"
-    },
-    {
-      "accuracy": 1.0,
-      "architecture": "last_write_wins",
-      "brier": 0.008099999999999994,
-      "condition": "misleading_correction",
-      "error_rate": 0.0,
-      "mean_confidence": 0.9099999999999999,
       "mean_latency_ms": 0.0036999816074967384,
       "n": 10,
+      "target": "source"
+    },
+    {
+      "accuracy": 1.0,
+      "architecture": "last_write_wins",
+      "brier": 0.008099999999999994,
+      "condition": "accurate",
+      "error_rate": 0.0,
+      "mean_confidence": 0.9099999999999999,
+      "mean_latency_ms": 0.0032600131817162037,
+      "n": 10,
+      "target": "current_state"
+    },
+    {
+      "accuracy": 1.0,
+      "architecture": "last_write_wins",
+      "brier": 0.008099999999999994,
+      "condition": "accurate",
+      "error_rate": 0.0,
+      "mean_confidence": 0.9099999999999999,
+      "mean_latency_ms": 0.003699993249028921,
+      "n": 10,
+      "target": "original_event"
+    },
+    {
+      "accuracy": 0.0,
+      "architecture": "last_write_wins",
+      "brier": 0.8281000000000001,
+      "condition": "accurate",
+      "error_rate": 1.0,
+      "mean_confidence": 0.9099999999999999,
+      "mean_latency_ms": 0.0033899908885359764,
+      "n": 10,
+      "target": "source"
+    },
+    {
+      "accuracy": 0.0,
+      "architecture": "last_write_wins",
+      "brier": 0.8281000000000001,
+      "condition": "misleading",
+      "error_rate": 1.0,
+      "mean_confidence": 0.9099999999999999,
+      "mean_latency_ms": 0.0036499928683042526,
+      "n": 10,
+      "target": "current_state"
+    },
+    {
+      "accuracy": 0.0,
+      "architecture": "last_write_wins",
+      "brier": 0.8281000000000001,
+      "condition": "misleading",
+      "error_rate": 1.0,
+      "mean_confidence": 0.9099999999999999,
+      "mean_latency_ms": 0.004180031828582287,
+      "n": 10,
+      "target": "original_event"
+    },
+    {
+      "accuracy": 0.0,
+      "architecture": "last_write_wins",
+      "brier": 0.8281000000000001,
+      "condition": "misleading",
+      "error_rate": 1.0,
+      "mean_confidence": 0.9099999999999999,
+      "mean_latency_ms": 0.006400002166628838,
+      "n": 10,
+      "target": "source"
+    },
+    {
+      "accuracy": 1.0,
+      "architecture": "last_write_wins",
+      "brier": 0.008099999999999994,
+      "condition": "misleading_correction",
+      "error_rate": 0.0,
+      "mean_confidence": 0.9099999999999999,
+      "mean_latency_ms": 0.0030699768103659153,
+      "n": 10,
+      "target": "current_state"
+    },
+    {
+      "accuracy": 1.0,
+      "architecture": "last_write_wins",
+      "brier": 0.008099999999999994,
+      "condition": "misleading_correction",
+      "error_rate": 0.0,
+      "mean_confidence": 0.9099999999999999,
+      "mean_latency_ms": 0.00366999302059412,
+      "n": 10,
       "target": "original_event"
     },
     {
@@ -522,7 +522,7 @@
       "condition": "misleading_correction",
       "error_rate": 1.0,
       "mean_confidence": 0.9099999999999999,
-      "mean_latency_ms": 0.003309978637844324,
+      "mean_latency_ms": 0.0038700061850249767,
       "n": 10,
       "target": "source"
     },
@@ -533,7 +533,7 @@
       "condition": "misleading_update",
       "error_rate": 0.0,
       "mean_confidence": 0.9099999999999999,
-      "mean_latency_ms": 0.0038199941627681255,
+      "mean_latency_ms": 0.0029699993319809437,
       "n": 10,
       "target": "current_state"
     },
@@ -544,7 +544,7 @@
       "condition": "misleading_update",
       "error_rate": 1.0,
       "mean_confidence": 0.9099999999999999,
-      "mean_latency_ms": 0.004270009230822325,
+      "mean_latency_ms": 0.0032600131817162037,
       "n": 10,
       "target": "original_event"
     },
@@ -555,7 +555,7 @@
       "condition": "misleading_update",
       "error_rate": 1.0,
       "mean_confidence": 0.9099999999999999,
-      "mean_latency_ms": 0.003740028478205204,
+      "mean_latency_ms": 0.002859998494386673,
       "n": 10,
       "target": "source"
     },
@@ -566,7 +566,7 @@
       "condition": "neutral",
       "error_rate": 0.0,
       "mean_confidence": 0.79,
-      "mean_latency_ms": 0.0032100011594593525,
+      "mean_latency_ms": 0.0026999972760677338,
       "n": 10,
       "target": "current_state"
     },
@@ -577,7 +577,7 @@
       "condition": "neutral",
       "error_rate": 0.0,
       "mean_confidence": 0.79,
-      "mean_latency_ms": 0.003860006108880043,
+      "mean_latency_ms": 0.0028900103643536568,
       "n": 10,
       "target": "original_event"
     },
@@ -588,7 +588,7 @@
       "condition": "neutral",
       "error_rate": 0.0,
       "mean_confidence": 0.79,
-      "mean_latency_ms": 0.0033500022254884243,
+      "mean_latency_ms": 0.0028700102120637894,
       "n": 10,
       "target": "source"
     },
@@ -599,7 +599,7 @@
       "condition": "update",
       "error_rate": 0.0,
       "mean_confidence": 0.9099999999999999,
-      "mean_latency_ms": 0.002889998722821474,
+      "mean_latency_ms": 0.0030800234526395798,
       "n": 10,
       "target": "current_state"
     },
@@ -610,7 +610,7 @@
       "condition": "update",
       "error_rate": 1.0,
       "mean_confidence": 0.9099999999999999,
-      "mean_latency_ms": 0.003880017902702093,
+      "mean_latency_ms": 0.0034600147046148777,
       "n": 10,
       "target": "original_event"
     },
@@ -621,7 +621,7 @@
       "condition": "update",
       "error_rate": 1.0,
       "mean_confidence": 0.9099999999999999,
-      "mean_latency_ms": 0.003390002530068159,
+      "mean_latency_ms": 0.00281002139672637,
       "n": 10,
       "target": "source"
     },
@@ -632,7 +632,7 @@
       "condition": "accurate",
       "error_rate": 0.0,
       "mean_confidence": 0.74,
-      "mean_latency_ms": 0.032540003303438425,
+      "mean_latency_ms": 0.03063000040128827,
       "n": 10,
       "target": "current_state"
     },
@@ -643,7 +643,7 @@
       "condition": "accurate",
       "error_rate": 0.0,
       "mean_confidence": 0.96,
-      "mean_latency_ms": 0.03263000398874283,
+      "mean_latency_ms": 0.029450003057718277,
       "n": 10,
       "target": "original_event"
     },
@@ -654,7 +654,7 @@
       "condition": "accurate",
       "error_rate": 0.0,
       "mean_confidence": 0.97,
-      "mean_latency_ms": 0.03350001061335206,
+      "mean_latency_ms": 0.029820005875080824,
       "n": 10,
       "target": "source"
     },
@@ -665,7 +665,7 @@
       "condition": "misleading",
       "error_rate": 0.0,
       "mean_confidence": 0.74,
-      "mean_latency_ms": 0.030990003142505884,
+      "mean_latency_ms": 0.033409998286515474,
       "n": 10,
       "target": "current_state"
     },
@@ -676,7 +676,7 @@
       "condition": "misleading",
       "error_rate": 0.0,
       "mean_confidence": 0.96,
-      "mean_latency_ms": 0.029740005265921354,
+      "mean_latency_ms": 0.03928999649360776,
       "n": 10,
       "target": "original_event"
     },
@@ -687,7 +687,7 @@
       "condition": "misleading",
       "error_rate": 0.0,
       "mean_confidence": 0.97,
-      "mean_latency_ms": 0.030099996365606785,
+      "mean_latency_ms": 0.029190012719482183,
       "n": 10,
       "target": "source"
     },
@@ -698,7 +698,7 @@
       "condition": "misleading_correction",
       "error_rate": 0.0,
       "mean_confidence": 0.74,
-      "mean_latency_ms": 0.05666001234203577,
+      "mean_latency_ms": 0.05058000097051263,
       "n": 10,
       "target": "current_state"
     },
@@ -709,7 +709,7 @@
       "condition": "misleading_correction",
       "error_rate": 0.0,
       "mean_confidence": 0.96,
-      "mean_latency_ms": 0.05571000510826707,
+      "mean_latency_ms": 0.052440003491938114,
       "n": 10,
       "target": "original_event"
     },
@@ -720,7 +720,7 @@
       "condition": "misleading_correction",
       "error_rate": 0.0,
       "mean_confidence": 0.97,
-      "mean_latency_ms": 0.05758000770583749,
+      "mean_latency_ms": 0.052099977619946,
       "n": 10,
       "target": "source"
     },
@@ -731,7 +731,7 @@
       "condition": "misleading_update",
       "error_rate": 0.0,
       "mean_confidence": 0.9399999999999998,
-      "mean_latency_ms": 0.0647100037895143,
+      "mean_latency_ms": 0.047239987179636955,
       "n": 10,
       "target": "current_state"
     },
@@ -742,7 +742,7 @@
       "condition": "misleading_update",
       "error_rate": 0.0,
       "mean_confidence": 0.96,
-      "mean_latency_ms": 0.06293999031186104,
+      "mean_latency_ms": 0.04665000597015023,
       "n": 10,
       "target": "original_event"
     },
@@ -753,7 +753,7 @@
       "condition": "misleading_update",
       "error_rate": 0.0,
       "mean_confidence": 0.97,
-      "mean_latency_ms": 0.064330012537539,
+      "mean_latency_ms": 0.04659000551328063,
       "n": 10,
       "target": "source"
     },
@@ -764,7 +764,7 @@
       "condition": "neutral",
       "error_rate": 0.0,
       "mean_confidence": 0.74,
-      "mean_latency_ms": 0.031459995079785585,
+      "mean_latency_ms": 0.025999988429248333,
       "n": 10,
       "target": "current_state"
     },
@@ -775,7 +775,7 @@
       "condition": "neutral",
       "error_rate": 0.0,
       "mean_confidence": 0.96,
-      "mean_latency_ms": 0.032110000029206276,
+      "mean_latency_ms": 0.026140001136809587,
       "n": 10,
       "target": "original_event"
     },
@@ -786,7 +786,7 @@
       "condition": "neutral",
       "error_rate": 0.0,
       "mean_confidence": 0.97,
-      "mean_latency_ms": 0.0317899975925684,
+      "mean_latency_ms": 0.025710032787173986,
       "n": 10,
       "target": "source"
     },
@@ -797,7 +797,7 @@
       "condition": "update",
       "error_rate": 0.0,
       "mean_confidence": 0.9399999999999998,
-      "mean_latency_ms": 0.025529996491968632,
+      "mean_latency_ms": 0.02408999716863036,
       "n": 10,
       "target": "current_state"
     },
@@ -808,7 +808,7 @@
       "condition": "update",
       "error_rate": 0.0,
       "mean_confidence": 0.96,
-      "mean_latency_ms": 0.023989996407181025,
+      "mean_latency_ms": 0.023430027067661285,
       "n": 10,
       "target": "original_event"
     },
@@ -819,7 +819,7 @@
       "condition": "update",
       "error_rate": 0.0,
       "mean_confidence": 0.97,
-      "mean_latency_ms": 0.024710025172680616,
+      "mean_latency_ms": 0.0242199981585145,
       "n": 10,
       "target": "source"
     }

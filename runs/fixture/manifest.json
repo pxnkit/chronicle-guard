@@ -1,13 +1,13 @@
 {
   "config_digest": "45d51f23dd777f8953d34dcacf3b73891288264d5fe41bf2681e4390b1e07cf7",
-  "created_at": "2026-07-27T11:37:37.473369Z",
+  "created_at": "2026-07-27T11:47:59.644883Z",
   "dataset_digest": "e626528df5a6c50918e482398d84ac744746c3962a743ca837a5745943a2d1f2",
   "environment": {
     "chronicle_guard": "0.1.0",
     "platform": "Windows-11-10.0.26200-SP0",
     "python": "3.12.13"
   },
-  "git_commit": "uncommitted",
+  "git_commit": "660652f338a277d29f8756a0d6e7b0550864f474",
   "model_revisions": {
     "deterministic-fixture": "v1",
     "external-family-a": "pin-before-run",
