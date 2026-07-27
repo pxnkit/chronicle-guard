@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use ChronicleGuard, cite the software release."
+title: "ChronicleGuard: Source-Aware Multimodal Recall Integrity Lab"
+type: software
+version: 0.1.0
+date-released: 2026-07-27
+authors:
+  - family-names: Brahmkhatri
+    given-names: Pankit
+    orcid: "https://orcid.org/0009-0001-2184-4005"
+repository-code: "https://github.com/pxnkit/chronicle-guard"
+url: "https://github.com/pxnkit/chronicle-guard"
+license: MIT
+keywords:
+  - multimodal memory
+  - agent evaluation
+  - causal inference
+  - source provenance
+

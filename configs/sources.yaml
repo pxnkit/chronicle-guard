@@ -1,0 +1,13 @@
+schema_version: "1.0"
+redistribution_policy: synthetic-only
+sources:
+  - id: chronicle-guard-synthetic-scenes
+    type: generated
+    license: CC0-1.0
+    version: "1.0"
+    intended_use: offline fixture and controlled benchmark
+    redistribution: allowed
+    contains_people: false
+    contains_sensitive_scenes: false
+external_data_enabled: false
+

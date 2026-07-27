@@ -1,0 +1,23 @@
+schema_version: "1.0"
+seed: 20260727
+models:
+  - id: deterministic-fixture
+    family: rules
+    revision: v1
+    enabled: true
+    temperature: 0
+  - id: external-family-a
+    family: openai-compatible
+    revision: pin-before-run
+    enabled: false
+    api_key_env: FAMILY_A_API_KEY
+  - id: external-family-b
+    family: openai-compatible
+    revision: pin-before-run
+    enabled: false
+    api_key_env: FAMILY_B_API_KEY
+reporting:
+  keep_models_separate: true
+  save_raw_responses: true
+  save_retrieval_trace: true
+

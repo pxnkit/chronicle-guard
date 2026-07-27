@@ -1,0 +1,83 @@
+[build-system]
+requires = ["hatchling==1.27.0", "editables==0.5"]
+build-backend = "hatchling.build"
+
+[project]
+name = "chronicle-guard"
+version = "0.1.0"
+description = "Source-aware evaluation for multimodal agent recall under conflicting updates"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+authors = [{ name = "Pankit Brahmkhatri" }]
+keywords = [
+  "multimodal-memory",
+  "agent-evaluation",
+  "causal-inference",
+  "fastapi",
+  "benchmark",
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+  "duckdb==1.4.3",
+  "fastapi==0.116.1",
+  "pillow==11.3.0",
+  "pydantic==2.11.7",
+  "pyyaml==6.0.2",
+  "typer==0.16.0",
+  "uvicorn[standard]==0.35.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "httpx==0.28.1",
+  "hypothesis==6.138.2",
+  "mypy==1.17.1",
+  "pytest==8.4.1",
+  "pytest-cov==6.2.1",
+  "ruff==0.12.10",
+  "types-PyYAML==6.0.12.20250516",
+]
+
+[project.scripts]
+chronicle-guard = "chronicle_guard.cli:app"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/chronicle_guard"]
+
+[tool.pytest.ini_options]
+addopts = "--strict-config --strict-markers -q"
+testpaths = ["tests/python"]
+
+[tool.coverage.run]
+branch = true
+source = ["chronicle_guard"]
+omit = [
+  "*/chronicle_guard/cli.py",
+  "*/chronicle_guard/models.py",
+]
+
+[tool.coverage.report]
+fail_under = 85
+show_missing = true
+skip_covered = true
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "RUF"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+packages = ["chronicle_guard"]

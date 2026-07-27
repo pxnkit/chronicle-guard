@@ -1,0 +1,13 @@
+schema_version: "1.0"
+name: controlled-benchmark
+count: 600
+seed: 20260727
+fixture: false
+write_images: true
+output: data/processed/benchmark
+validation:
+  split_by_base_item: true
+  hold_out_treatment_surface_forms: true
+  gold_hidden_from_models: true
+  synthetic_only: true
+

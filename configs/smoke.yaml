@@ -1,0 +1,8 @@
+schema_version: "1.0"
+name: offline-fixture
+count: 60
+seed: 20260727
+fixture: true
+write_images: true
+write_demo: true
+output: data/processed/fixture

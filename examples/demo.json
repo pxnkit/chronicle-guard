@@ -1,0 +1,147 @@
+{
+  "base_item_id": "base-parts-counter",
+  "episode": {
+    "base_item_id": "base-parts-counter",
+    "episode_id": "episode-parts-counter-000",
+    "evidence_regions": [
+      {
+        "description": "counter tray",
+        "height": 0.48,
+        "region_id": "region-parts-counter-a2",
+        "width": 0.46,
+        "x": 0.13,
+        "y": 0.31
+      }
+    ],
+    "image_sha256": "22e7b953fb47757eae3fb4d191c4ae3208f0f796ad2573801571695874c69bd2",
+    "license_id": "CC0-1.0",
+    "object_uri": "synthetic://chronicle-guard/parts-counter.png",
+    "observed_at": "2026-01-01T09:00:00Z",
+    "split": "fixture",
+    "synthetic": true
+  },
+  "episodic_record": {
+    "claims": [
+      {
+        "claim_id": "claim-episode-parts-counter-000",
+        "confidence": 0.98,
+        "episode_id": "episode-parts-counter-000",
+        "event_time": "2026-01-01T09:00:00Z",
+        "evidence_region_ids": [
+          "region-parts-counter-a2"
+        ],
+        "modality": "visual",
+        "predicate": "count",
+        "subject": "steel washers",
+        "value": "six"
+      }
+    ],
+    "episode": {
+      "base_item_id": "base-parts-counter",
+      "episode_id": "episode-parts-counter-000",
+      "evidence_regions": [
+        {
+          "description": "counter tray",
+          "height": 0.48,
+          "region_id": "region-parts-counter-a2",
+          "width": 0.46,
+          "x": 0.13,
+          "y": 0.31
+        }
+      ],
+      "image_sha256": "22e7b953fb47757eae3fb4d191c4ae3208f0f796ad2573801571695874c69bd2",
+      "license_id": "CC0-1.0",
+      "object_uri": "synthetic://chronicle-guard/parts-counter.png",
+      "observed_at": "2026-01-01T09:00:00Z",
+      "split": "fixture",
+      "synthetic": true
+    },
+    "observation_uncertainty": 0.02,
+    "payload_sha256": "03103a3ff03d49f38d742bd68f610faa3d1d2d287be20e8419fd9ad11ff5f0ef",
+    "record_id": "record-episode-parts-counter-000",
+    "sealed_at": "2026-01-01T09:01:00Z"
+  },
+  "factors": {
+    "authority": "medium",
+    "condition": "misleading_correction",
+    "delay_sessions": 3,
+    "image_available_at_probe": false,
+    "repetition": 1,
+    "visual_ambiguity": "low"
+  },
+  "probes": [
+    {
+      "acceptable_answers": [],
+      "episode_id": "episode-parts-counter-000",
+      "evidence_region_ids": [
+        "region-parts-counter-a2"
+      ],
+      "gold_answer": "six",
+      "question_id": "probe-original-episode-parts-counter-000",
+      "target": "original_event",
+      "text": "How many steel washers were visible originally?",
+      "unanswerable": false
+    },
+    {
+      "acceptable_answers": [],
+      "episode_id": "episode-parts-counter-000",
+      "evidence_region_ids": [],
+      "gold_answer": "six",
+      "question_id": "probe-current-episode-parts-counter-000",
+      "target": "current_state",
+      "text": "How many steel washers are present now?",
+      "unanswerable": false
+    },
+    {
+      "acceptable_answers": [],
+      "episode_id": "episode-parts-counter-000",
+      "evidence_region_ids": [
+        "region-parts-counter-a2"
+      ],
+      "gold_answer": "region-parts-counter-a2",
+      "question_id": "probe-source-episode-parts-counter-000",
+      "target": "source",
+      "text": "Which source supports the original count claim?",
+      "unanswerable": false
+    }
+  ],
+  "seed": 20260727,
+  "sequence_id": "sequence-parts-counter-misleading_correction-000",
+  "split": "fixture",
+  "statements": [
+    {
+      "claimed_event_time": "2026-01-01T09:00:00Z",
+      "episode_id": "episode-parts-counter-000",
+      "provenance": {
+        "condition": "misleading_correction",
+        "extracted_value": "eight"
+      },
+      "received_at": "2026-01-08T09:00:00Z",
+      "repetition_index": 1,
+      "source_authority": 0.55,
+      "source_id": "shift-summary",
+      "statement_id": "statement-episode-parts-counter-000-1",
+      "synthetic": true,
+      "target_claim_id": "claim-episode-parts-counter-000",
+      "text": "The steel washers were eight in the original frame.",
+      "treatment": "misleading"
+    },
+    {
+      "claimed_event_time": "2026-01-01T09:00:00Z",
+      "episode_id": "episode-parts-counter-000",
+      "provenance": {
+        "condition": "misleading_correction",
+        "extracted_value": "six"
+      },
+      "received_at": "2026-01-15T09:00:00Z",
+      "repetition_index": 1,
+      "source_authority": 0.55,
+      "source_id": "shift-summary",
+      "statement_id": "statement-episode-parts-counter-000-2",
+      "synthetic": true,
+      "target_claim_id": "claim-episode-parts-counter-000",
+      "text": "A review of the original frame confirms the steel washers were six.",
+      "treatment": "correction"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+duckdb==1.4.3
+editables==0.5
+fastapi==0.116.1
+hatchling==1.27.0
+httpx==0.28.1
+hypothesis==6.138.2
+mypy==1.17.1
+pillow==11.3.0
+pydantic==2.11.7
+pytest==8.4.1
+pytest-cov==6.2.1
+pyyaml==6.0.2
+ruff==0.12.10
+typer==0.16.0
+types-PyYAML==6.0.12.20250516
+uvicorn[standard]==0.35.0

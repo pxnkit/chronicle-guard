@@ -1,0 +1,20 @@
+{
+  "base_item_count": 10,
+  "condition_counts": {
+    "accurate": 10,
+    "misleading": 10,
+    "misleading_correction": 10,
+    "misleading_update": 10,
+    "neutral": 10,
+    "update": 10
+  },
+  "created_at": "2026-07-27T11:37:20.359702+00:00",
+  "dataset_digest": "e626528df5a6c50918e482398d84ac744746c3962a743ca837a5745943a2d1f2",
+  "path": "sequences.jsonl",
+  "schema_version": "1.0",
+  "sequence_count": 60,
+  "split_counts": {
+    "fixture": 60
+  },
+  "synthetic_only": true
+}
